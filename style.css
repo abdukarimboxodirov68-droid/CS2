@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Quantico:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Quantico", sans-serif;
+}
+
+
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+select{
+    background-color: #272C3D;
+    color: white;
+    
+}
+
+header{
+    padding: 30px;
+    background-color: #272C3D;
+}
+header .container{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+input{
+   background-color: #404864;
+   color: white;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+.box{
+    background-image: url(./Bg.png);
+    height: 800px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    text-align: center;
+    font-size: 30px;
+    color: white;
+
+}
+
+.hero2{
+    background-color: #000000;
+}
+.hero3{
+    background-color: #000000;
+    padding: 50px;
+}
+.ota{
+   display: flex;
+    padding: 50px;
+    
+}
+p{
+    gap: 40px;
+    color: white;
+    font-size: 15px;
+}
+.ota img{
+    padding-right: 50px;
+}
+footer{
+    background-color: #404864;
+  
+}
+.oxirgi{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+footer nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
